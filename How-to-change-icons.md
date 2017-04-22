@@ -45,8 +45,8 @@ Go in PackageFiles/Assets directory and modify the three images you see:
 
 Now you can simply double-click on your pack.bat file and you will get a new appx with the correct icons.
 
-[[https://github.com/UWP-Open-Source-Community/Documentation/blob/master/Images/change_icon_06.PNG]]
-
+[[https://github.com/UWP-Open-Source-Community/Documentation/blob/master/Images/change_icon_06a.PNG]]
+[[https://github.com/UWP-Open-Source-Community/Documentation/blob/master/Images/change_icon_06b.PNG]]
 
 
 
