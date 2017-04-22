@@ -12,7 +12,7 @@ You can see an example in this image:
 
 # Preparing the batch file
 
-Download this [pack.bat](Documentation/DesktopBridge/pack.bat ) file and put it in the directory containing .pfx and PackageFiles.
+Download this [pack.bat](https://github.com/UWP-Open-Source-Community/Documentation/blob/master/DesktopBridge/pack.bat) file and put it in the directory containing .pfx and PackageFiles.
 
 [[https://github.com/UWP-Open-Source-Community/Documentation/blob/master/Images/change_icon_02.PNG]]
 
